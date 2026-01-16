@@ -1,0 +1,485 @@
+//attendance
+[{
+  "_id": {
+    "$oid": "6968f09f05dae584b72df8c0"
+  },
+  "attendace_absent_date": "2026-01-15",
+  "attendance_absent_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968f09f05dae584b72df8c1"
+  },
+  "attendace_absent_date": "2026-01-15",
+  "attendance_absent_id": "6968d9f405dae584b72df8b3"
+},
+{
+  "_id": {
+    "$oid": "6968f97a05dae584b72df8ca"
+  },
+  "attendace_absent_date": "2020-10-20",
+  "attendance_absent_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968f97a05dae584b72df8cb"
+  },
+  "attendace_absent_date": "2020-10-20",
+  "attendance_absent_id": "6968d9f405dae584b72df8b3"
+}]
+
+
+
+//codekata
+[{
+  "_id": {
+    "$oid": "6968db8105dae584b72df8bc"
+  },
+  "codekata_user_id": "6968d9f405dae584b72df8b2",
+  "codekata_question_id": "q501",
+  "codekata_solved_user_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968e53905dae584b72df8bd"
+  },
+  "codekata_user_id": "6968d9f405dae584b72df8b2",
+  "codekata_question_id": "q502",
+  "codekata_solved_user_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968e53905dae584b72df8be"
+  },
+  "codekata_user_id": "6968d9f405dae584b72df8b3",
+  "codekata_question_id": "q503",
+  "codekata_solved_user_id": "6968d9f405dae584b72df8b3"
+},
+{
+  "_id": {
+    "$oid": "6968e53905dae584b72df8bf"
+  },
+  "codekata_user_id": "6968d9f405dae584b72df8b3",
+  "codekata_question_id": "q504",
+  "codekata_solved_user_id": "6968d9f405dae584b72df8b3"
+}]
+
+//company
+[{
+  "_id": {
+    "$oid": "6968fd1b05dae584b72df8d0"
+  },
+  "company_name": "HCL",
+  "company_drive_name": "placement",
+  "company_drive_date": "2020-10-20",
+  "user_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968fd1b05dae584b72df8d1"
+  },
+  "company_name": "Wipro",
+  "company_drive_name": "placement",
+  "company_drive_date": "2020-10-15",
+  "user_id": "6968d9f405dae584b72df8b3"
+},
+{
+  "_id": {
+    "$oid": "6968fd1b05dae584b72df8d2"
+  },
+  "company_name": "TCS",
+  "company_drive_name": "placement",
+  "company_drive_date": "2020-10-20",
+  "user_id": "6968d9f405dae584b72df8b4"
+},
+{
+  "_id": {
+    "$oid": "6968fd1b05dae584b72df8d3"
+  },
+  "company_name": "Deloitte",
+  "company_drive_name": "placement",
+  "company_drive_date": "2026-01-15",
+  "user_id": "6968d9f405dae584b72df8b7"
+},
+{
+  "_id": {
+    "$oid": "6968fd1b05dae584b72df8d4"
+  },
+  "company_name": "Infosys",
+  "company_drive_name": "placement",
+  "company_drive_date": "2026-01-15",
+  "user_id": "6968d9f405dae584b72df8b7"
+}]
+
+//mentor
+[{
+  "_id": {
+    "$oid": "6968f26f05dae584b72df8c2"
+  },
+  "mentor_name": "m101",
+  "mentor_topic": "react",
+  "mentor_status": "active"
+},
+{
+  "_id": {
+    "$oid": "6968f26f05dae584b72df8c3"
+  },
+  "mentor_name": "m102",
+  "mentor_topic": "node",
+  "mentor_status": "active"
+}]
+
+//task
+[{
+  "_id": {
+    "$oid": "6968fac705dae584b72df8cc"
+  },
+  "task_topic_id": "6968f57e05dae584b72df8c4",
+  "task_start_date": "2020-10-20",
+  "task_completion_date": "2020-10-30",
+  "task_user_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968fac705dae584b72df8cd"
+  },
+  "task_topic_id": "6968f57e05dae584b72df8c5",
+  "task_start_date": "2020-10-20",
+  "task_completion_date": "2020-10-30",
+  "task_user_id": "6968d9f405dae584b72df8b2"
+},
+{
+  "_id": {
+    "$oid": "6968fac705dae584b72df8ce"
+  },
+  "task_topic_id": "6968f57e05dae584b72df8c7",
+  "task_start_date": "2020-10-05",
+  "task_completion_date": "2020-10-10",
+  "task_user_id": "6968d9f405dae584b72df8b4"
+},
+{
+  "_id": {
+    "$oid": "6968fac705dae584b72df8cf"
+  },
+  "task_topic_id": "6968f57e05dae584b72df8c8",
+  "task_start_date": "2020-10-05",
+  "task_completion_date": "2020-10-10",
+  "task_user_id": "6968d9f405dae584b72df8b5"
+}]
+
+//topics
+[{
+  "_id": {
+    "$oid": "6968f57e05dae584b72df8c4"
+  },
+  "topic_name": "React",
+  "topic_date": "2020-10-10",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968f57e05dae584b72df8c5"
+  },
+  "topic_name": "Node",
+  "topic_date": "2020-10-15",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968f57e05dae584b72df8c6"
+  },
+  "topic_name": "Html",
+  "topic_date": "2020-10-20",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968f57e05dae584b72df8c7"
+  },
+  "topic_name": "Css",
+  "topic_date": "2020-10-20",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+},
+{
+  "_id": {
+    "$oid": "6968f57e05dae584b72df8c8"
+  },
+  "topic_name": "Javascript",
+  "topic_date": "2020-10-20",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+},
+{
+  "_id": {
+    "$oid": "6968f57e05dae584b72df8c9"
+  },
+  "topic_name": "Jquery",
+  "topic_date": "2020-10-10",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+}]
+
+//users
+[{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b2"
+  },
+  "user_name": "Arjun Kumar",
+  "user_email": "arjun.kumar@example.com",
+  "user_password": "pass1234",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b3"
+  },
+  "user_name": "Priya Singh",
+  "user_email": "priya.singh@example.com",
+  "user_password": "priya@567",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b4"
+  },
+  "user_name": "Rahul Mehta",
+  "user_email": "rahul.mehta@example.com",
+  "user_password": "rahul@890",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b5"
+  },
+  "user_name": "Sneha Nair",
+  "user_email": "sneha.nair@example.com",
+  "user_password": "sneha@321",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b6"
+  },
+  "user_name": "Karan Patel",
+  "user_email": "karan.patel@example.com",
+  "user_password": "karan@654",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c2"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b7"
+  },
+  "user_name": "Ananya Roy",
+  "user_email": "ananya.roy@example.com",
+  "user_password": "ananya@987",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b8"
+  },
+  "user_name": "Vivek Sharma",
+  "user_email": "vivek.sharma@example.com",
+  "user_password": "meera@222",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8b9"
+  },
+  "user_name": "Meera Joshi",
+  "user_email": "meera.joshi@example.com",
+  "user_password": "pass1234",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8ba"
+  },
+  "user_name": "Dev Malhotra",
+  "user_email": "dev.malhotra@example.com",
+  "user_password": "dev@333",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+},
+{
+  "_id": {
+    "$oid": "6968d9f405dae584b72df8bb"
+  },
+  "user_name": "Riya Kapoor",
+  "user_email": "riya.kapoor@example.com",
+  "user_password": "riya@444",
+  "user_createdon": "2026-01-15",
+  "mentor_id": "6968f26f05dae584b72df8c3"
+}]
+
+
+
+
+Find all the topics and tasks which are thought in the month of October
+db.task.aggregate([
+  {
+    $addFields: {
+      task_topic_id: { $toObjectId: "$task_topic_id" },
+      task_start_date: { $toDate: "$task_start_date" }
+    }
+  },
+  {
+    $lookup: {
+      from: "topic",
+      localField: "task_topic_id",
+      foreignField: "_id",
+      as: "task_topic_details"
+    }
+  },
+  { $unwind: "$task_topic_details" },
+  {
+    $match: {
+      task_start_date: {
+        $gte: ISODate("2020-10-15T00:00:00Z"),
+        $lte: ISODate("2020-10-31T23:59:59Z")
+      }
+    }
+  }
+])
+
+
+Find all the company drives which appeared between 15 oct-2020 and 31-oct-2020
+db.company.aggregate([
+  { $addFields: { company_drive_date: { $toDate: "$company_drive_date" } } },
+  { $match: { company_drive_date: { $gte: ISODate("2020-10-15T00:00:00Z"), $lte: ISODate("2020-10-31T23:59:59Z") } } }
+])
+
+
+
+Find all the company drives and students who are appeared for the placement.
+db.company.aggregate([
+  {
+    $addFields:{
+      user_id:{$toObjectId:"$user_id"}
+    }
+  },
+  {
+    $lookup:{
+      from:"users",
+      localField:"user_id",
+      foreignField:"_id",
+      as:"appeared_user"
+    }
+  }
+])
+
+
+Find the number of problems solved by the user in codekata
+db.codekata.aggregate([
+  {
+    $addFields:{
+    codekata_solved_user_id:{$toObjectId:"$codekata_solved_user_id"}
+    }
+  },
+  {
+    $lookup:{
+      from:"users",
+      localField:"codekata_solved_user_id",
+      foreignField:"_id",
+      as:"codekata_solved"
+    }
+  }
+])
+
+Find all the mentors with who has the mentee's count more than 15
+db.users.aggregate([
+  {
+    $addFields:{
+      mentor_id:{$toObjectId:"$mentor_id"}
+    }
+  },
+  {
+    $group: {
+      _id: "$mentor_id",       
+      menteeCount: { $sum: 1 } 
+    }
+  },
+  { $match: { menteeCount: { $gt: 4 } } },
+  {
+    $lookup: {
+      from: "mentor",          
+      localField: "_id",       
+      foreignField: "_id",     
+      as: "mentor_details"
+    }
+  }
+
+//Find the number of users who are absent and task is not submitted  between 15 oct-2020 and 31-oct-2020
+db.task.aggregate([
+  {
+    $addFields:{
+      task_completion_date:{$toDate:"$task_completion_date"},
+    }
+  },
+  {
+    $match: {
+    task_completion_date: {
+        $gte: ISODate("2020-10-15T00:00:00Z"),
+        $lte: ISODate("2020-10-31T23:59:59Z")
+      }
+    }
+  },
+  {
+    $lookup: {
+      from: "attendance",
+      localField: "attendance_absent_id",
+      foreignField: "task_user_id",
+      as: "task_details"
+    }
+  },
+  {
+    $count: "absent_not_submitted_users"
+  }
+])
+
+
+
+/*db.task.aggregate([
+  {
+    $addFields:{
+      task_completion_date:{$toDate:"$task_completion_date"},
+      task_user_id:{$toObjectId:"$task_user_id"},
+    }
+  },
+  {
+    $match: {
+    task_completion_date: {
+        $gte: ISODate("2020-10-15T00:00:00Z"),
+        $lte: ISODate("2020-10-31T23:59:59Z")
+      }
+    }
+  },
+  {
+    $lookup: {
+      from: "attendance",
+      localField: "attendance_absent_id",
+      foreignField: "task_user_id",
+      as: "task_details"
+    }
+  },
+  {
+    $count: "absent_not_submitted_users"
+  },
+  {
+    $lookup: {
+      from: "users",
+      localField: "_id",     // join with users
+      foreignField: "task_user_id",            // _id in users
+      as: "user_details"
+    }
+  },
+  { $unwind: "$user_details" },
+
+])*/
